@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light dark;
+  --border: light-dark(#d5d9de, #3a4048);
+  --muted: light-dark(#59636e, #9aa4af);
+  --accent: light-dark(#0b5cad, #7ab8f5);
+  --on-accent: light-dark(#fff, #0d1117);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1 {
+  margin: 0;
+}
+
+h2 {
+  margin-top: 2.5rem;
+}
+
+.host,
+small {
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font: inherit;
+}
+
+button {
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notice {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+}
+
+.errorlist {
+  padding: 0;
+  list-style: none;
+  color: light-dark(#b42318, #ff9b90);
+}
+
+.entries {
+  padding: 0;
+  list-style: none;
+}
+
+.entries li {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+
+.entries p {
+  margin: 0;
+}

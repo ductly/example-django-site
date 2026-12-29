@@ -1,0 +1,37 @@
+{% load static %}<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Guestbook</title>
+    <link rel="stylesheet" href="{% static 'guestbook/style.css' %}">
+  </head>
+  <body>
+    <main>
+      <h1>Guestbook</h1>
+      <p class="host">Served by Django at <strong>{{ host }}</strong></p>
+
+      {% for message in messages %}
+        <p class="notice" role="status">{{ message }}</p>
+      {% endfor %}
+
+      <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Sign the guestbook</button>
+      </form>
+
+      <h2>Entries</h2>
+      <ul class="entries">
+        {% for entry in entries %}
+          <li>
+            <p>{{ entry.message|linebreaksbr }}</p>
+            <small>{{ entry.name }}, {{ entry.created_at|timesince }} ago</small>
+          </li>
+        {% empty %}
+          <li>No entries yet. Be the first to sign.</li>
+        {% endfor %}
+      </ul>
+    </main>
+  </body>
+</html>

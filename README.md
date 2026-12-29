@@ -73,8 +73,8 @@ These can be set in `config/settings.py` or as environment variables:
 | `DUCTLY_TEMPORARY=True` | Use a new temporary URL on every run. |
 | `DUCTLY_API_KEY` | Use this API key instead of the saved sign-in. Keep it out of version control. |
 
-See the [SDK's Django documentation](https://ductly-python.readthedocs.io) for
-the rest.
+See the [SDK's Django guide](https://ductly-sdk-for-python.readthedocs.io/en/latest/django.html)
+for the rest.
 
 ## Tests
 
